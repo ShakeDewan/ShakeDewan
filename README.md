@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  <a href="https://shakedewan.com"><img src="https://img.shields.io/badge/Personal%20Site-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal site badge" /></a>
+  <a href="https://askshake.com"><img src="https://img.shields.io/badge/Personal%20Site-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal site badge" /></a>
   <a href="https://aiforward.ca"><img src="https://img.shields.io/badge/AI%20Forward-123C69?style=for-the-badge&logo=sparkfun&logoColor=white" alt="AI Forward badge" /></a>
   <a href="https://canadianfunding.ca"><img src="https://img.shields.io/badge/Canadian%20Funding-2563EB?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Canadian Funding badge" /></a>
   <a href="https://www.linkedin.com/in/shake-the-ai-guy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" /></a>
@@ -50,7 +50,7 @@ I work best where the stakes are real: when a company needs more than a prototyp
 
 | Platform | Role | What It Means |
 | --- | --- | --- |
-| [Shake Dewan](https://shakedewan.com) | Personal platform | My home base for case studies, positioning, essays, speaking, and executive track record. |
+| [Shake Dewan](https://askshake.com) | Personal platform | My home base for case studies, positioning, essays, speaking, and executive track record. |
 | [AI Forward](https://aiforward.ca) | Founder & CEO | Production AI systems, automations, and strategic advisory for serious operators and SMBs. |
 | [Canadian Funding](https://canadianfunding.ca) | CEO | Growth capital, grants, and funding strategy to help companies scale with leverage. |
 
